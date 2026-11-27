@@ -118,4 +118,6 @@ IDE окремо має **Theme**, вибір **Accent color** і **Reset accent
 
 Докладну поведінку команд і приклади шукайте в [українській Wiki](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/wiki/Home).
 
+Роботу із сеансом та 69 кодів помилок V65.0.3 описано в [довіднику API](docs/api/Overview.md) десятьма мовами.
+
 Оригінальний клієнт: [ClassicUO Team](https://github.com/ClassicUO/ClassicUO). Зміни Manager, Bad Newbie та C# IDE: [проєкт Bad Newbie](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE).
